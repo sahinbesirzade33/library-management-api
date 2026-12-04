@@ -39,7 +39,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
@@ -124,7 +124,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
@@ -204,7 +204,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
@@ -421,7 +421,7 @@
                           "variable": [
                             {
                               "key": "id",
-                              "value": "4863"
+                              "value": "1"
                             }
                           ]
                         }
@@ -495,7 +495,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
@@ -618,7 +618,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"bookId\": 9926,\n  \"memberId\": 6356\n}",
+                  "raw": "{\n  \"bookId\": 1,\n  \"memberId\": 3\n}",
                   "options": {
                     "raw": {
                       "headerFamily": "json",
@@ -686,32 +686,6 @@
                   "body": "{\n  \"id\": 1847,\n  \"bookId\": 101,\n  \"memberId\": 9285,\n  \"borrowDate\": \"1974-09-12\",\n  \"returnDate\": \"2002-05-10\",\n  \"status\": \"RETURNED\"\n}"
                 }
               ]
-            },
-            {
-              "name": "Return Book",
-              "request": {
-                "method": "PUT",
-                "header": [],
-                "url": {
-                  "raw": ""
-                }
-              },
-              "response": [
-                {
-                  "name": "Return Book",
-                  "originalRequest": {
-                    "method": "GET",
-                    "header": [],
-                    "url": {
-                      "raw": ""
-                    }
-                  },
-                  "_postman_previewlanguage": "json",
-                  "header": null,
-                  "cookie": [],
-                  "body": ""
-                }
-              ]
             }
           ]
         },
@@ -744,7 +718,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
@@ -829,7 +803,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
@@ -909,7 +883,7 @@
                       "variable": [
                         {
                           "key": "id",
-                          "value": "4863"
+                          "value": "1"
                         }
                       ]
                     }
